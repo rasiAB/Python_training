@@ -34,3 +34,35 @@ print(thisdict)
 #remove
 thisdict.pop("color")
 print(thisdict)
+
+for x in thisdict:
+    print(x)
+
+for x, y in thisdict.items():
+    print(x,y)
+
+#copy dict
+my_dict=thisdict.copy()
+print(my_dict)
+
+#nested
+child1 = {
+  "name" : "Devansh",
+  "year" : 2004
+}
+child2 = {
+  "name" : "Saransh",
+  "year" : 2007
+}
+child3 = {
+  "name" : "Priyansh",
+  "year" : 2011
+}
+
+myfamily = {
+  "child1" : child1,
+  "child2" : child2,
+  "child3" : child3
+}
+
+print(myfamily["child2"]["name"])
