@@ -155,7 +155,7 @@ if len(students) > 0:
     print("Marks stored in an array:", marks_array)
 
 
-# Iterator example: go through subject names one by one
+# Iterator - an object that allows to access elements one at a time.
 print("\nSubjects:")
 subject_iterator = iter(subjects)
 
