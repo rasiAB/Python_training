@@ -21,3 +21,7 @@ with open("demofile.txt", "a") as f:
 #open and read the file after the appending:
 with open("demofile.txt") as f:
   print(f.read())
+
+import os
+if os.path.exists("demofile.txt"):
+   os.remove("demofile.txt")
