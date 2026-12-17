@@ -13,14 +13,14 @@ class Student:
             self.name = name
             self.marks = marks
 
-        def __str__(self):
+        def __str__(self):#method that controls how an object is displayed as a string.
             return self.name + ": " + str(self.marks)
 
     # Constructor
     def __init__(self, name, roll_no):
         self.name = name
         self.roll_no = roll_no
-        self.subjects = []
+        self.subjects = []#empty list for storing the subjects of the particular student.
         self.__total = 0  # private variable
         Student.student_count += 1
 
@@ -54,11 +54,11 @@ class Student:
         else:
             return "F"
 
-    # Encapsulation: getter method to access total marks
+    # Encapsulation: to retreive the value
     def get_total(self):
         return self.__total
 
-    # Encapsulation: setter method to update total marks
+    # Encapsulation: to update a value
     def set_total(self, total):
         if total >= 0:
             self.__total = total
@@ -95,7 +95,7 @@ class Student:
 class SportsStudent(Student):
 
     def __init__(self, name, roll_no, sport):
-        super().__init__(name, roll_no)
+        super().__init__(name, roll_no)#used to access functionality from the parent class.
         self.sport = sport
 
     # Method overriding and polymorphism
@@ -105,7 +105,7 @@ class SportsStudent(Student):
 
 
 # Create student objects
-student1 = Student("Aarav", 101)
+student1 = Student("Rasika", 101)
 student1.add_subject("English", 85)
 student1.add_subject("Maths", 92)
 student1.add_subject("Science", 78)
